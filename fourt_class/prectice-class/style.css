@@ -1,0 +1,38 @@
+/* p{
+    line-height: 40px;
+    word-spacing: 10px;
+    letter-spacing: 10px;
+
+} */
+ /* p{
+    text-align: justify;
+    text-align: left;
+    text-align: right;
+    text-align: center;
+ } */
+  /* p{
+    vertical-align: text-top;
+    vertical-align: text-bottom;
+    text-indent: 10px;
+    text-shadow: 2px 2px 4px red;
+    
+  } */
+   /* div{
+    width: 100px;
+    height: 100px;
+   border: 1px solid red;
+  
+   }
+   div:hover{
+    box-shadow: 5px 5px 8px rgb(4, 0, 128);
+
+   } */
+    p::first-letter{
+        font-size: 20px;
+        color: red;
+
+
+    }
+    p::first-line{
+        background-color: red;
+    }

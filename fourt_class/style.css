@@ -1,0 +1,68 @@
+p{
+    /* line-height: 40px;
+    word-spacing: 10px;
+    letter-spacing: 10px; */
+    /* text-align: justify;
+    text-align: right;
+    text-align: center; */
+    /* text-indent: 10px;
+    text-shadow: 10px 10px 10px rebeccapurple; */
+
+
+}
+/* img{
+    vertical-align: text-top;
+    vertical-align: text-bottom;
+    vertical-align: baseline;
+    vertical-align: middle;
+
+
+} */
+ /* div{
+    width: 100px;
+    height: 100px;
+    border: 1px solid red; */
+    /* box-shadow: -50px 5px 10px red; */
+
+/* div{
+    width: 100px;
+    height: 100px;
+    border: 1px solid black;
+} */
+ /* p::first-line{
+    font-size: 20px;
+    color: red;
+    font-weight: 10px;
+
+
+ } */
+
+ /* p::first-letter{
+    font-size: 20px;
+    color: red;
+    font-weight: 10px;
+    background-color: blue;
+    text-shadow: 10px 2px 20px gold;
+    
+
+ } */
+  /* a:link{
+    color: red;
+
+
+  }
+  a:active{
+    color: hotpink;
+  }
+  a:visited{
+    color: firebrick;
+  } */
+  /* a:hover{
+color: rgb(200, 20, 150);
+  } */
+
+  input:focus{
+    /* border: none;
+    outline: none; */
+    outline: color(green);
+  };
