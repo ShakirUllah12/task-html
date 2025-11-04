@@ -1,0 +1,22 @@
+/* p[id]{
+    color: red;
+}
+p[class]{
+    color: red;
+    background-color: aqua;
+} */
+ /* p[class="para"]{
+    background-color: aqua;
+ } */
+  /* p[class~="para"]{
+    background-color: red;
+  } */
+   /* p[class^="desc"]{
+    background-color: honeydew;
+   } */
+    /* p[class$="x"]{
+       background-color: aqua;
+    }  */
+      /* p[class*="suffix"]{
+        background-color: red;
+      } */
